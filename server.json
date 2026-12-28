@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "com.capitalrefinery/verified-deal-memory",
-  "title": "Capital Refinery — Verified Deal Memory MCP",
-  "description": "Read-only private-markets MCP server exposing cell-cited financials, QoE add-back bridges, covenant headroom, Stress Lab outputs, and explicit missing-data refusals.",
-  "version": "1.0.0",
+  "title": "Capital Refinery — Remote MCP & Verified Deal Memory",
+  "description": "Read-only private-markets MCP server (11 tools on /api/mcp/v1) exposing cell-cited Deal Spines, statement tie-outs, covenant headroom ledgers, stress previews, revision drift, and explicit missing-data refusals.",
+  "version": "1.1.0",
   "websiteUrl": "https://capitalrefinery.com/integrations/claude",
   "repository": {
     "url": "https://github.com/duainemcdonald/capitalrefinery-mcp",
@@ -15,8 +15,8 @@
       "url": "https://capitalrefinery.com/api/mcp/v1",
       "headers": [
         {
-          "name": "Authorization",
-          "description": "Bearer token using a tenant-scoped mcp:read API key from Capital Refinery Admin & Governance -> API Keys.",
+          "name": "X-API-KEY",
+          "description": "Tenant-scoped mcp:read API key provisioned in Capital Refinery Admin & Governance -> API Keys.",
           "isRequired": true,
           "isSecret": true
         }
